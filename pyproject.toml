@@ -43,9 +43,9 @@ dev = [
 josaa-csab = "josaa_csab_pipeline.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/your-username/josaa-csab-orcr-pipeline"
-Issues = "https://github.com/your-username/josaa-csab-orcr-pipeline/issues"
-Documentation = "https://github.com/your-username/josaa-csab-orcr-pipeline#readme"
+Homepage = "https://github.com/Closingrank/josaa-csab-pipeline"
+Issues = "https://github.com/Closingrank/josaa-csab-pipeline/issues"
+Documentation = "https://github.com/Closingrank/josaa-csab-pipeline#readme"
 
 [tool.setuptools]
 packages = ["josaa_csab_pipeline", "scripts"]

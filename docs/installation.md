@@ -9,8 +9,8 @@
 ## From GitHub
 
 ```bash
-git clone https://github.com/your-username/josaa-csab-orcr-pipeline.git
-cd josaa-csab-orcr-pipeline
+git clone https://github.com/Closingrank/josaa-csab-pipeline.git
+cd josaa-csab-pipeline
 python -m venv .venv
 ```
 
@@ -42,7 +42,7 @@ After the project is published on GitHub, users can install directly from the
 repository:
 
 ```bash
-python -m pip install "git+https://github.com/your-username/josaa-csab-orcr-pipeline.git"
+python -m pip install "git+https://github.com/Closingrank/josaa-csab-pipeline.git"
 python -m playwright install chromium
 ```
 

@@ -30,8 +30,8 @@ publisher.
 ## Quick Start
 
 ```powershell
-git clone https://github.com/your-username/josaa-csab-orcr-pipeline.git
-cd josaa-csab-orcr-pipeline
+git clone https://github.com/Closingrank/josaa-csab-pipeline.git
+cd josaa-csab-pipeline
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
