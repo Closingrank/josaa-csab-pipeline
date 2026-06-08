@@ -1,0 +1,16 @@
+# Runtime dependencies for users who prefer requirements files.
+# The installable package metadata in pyproject.toml is the source of truth.
+beautifulsoup4>=4.14,<5
+lxml>=5,<7
+openpyxl>=3.1,<4
+pandas>=2.2,<3
+playwright>=1.54,<2
+requests>=2.32,<3
+playwright==1.54.0
+pandas==2.3.3
+openpyxl==3.1.5
+beautifulsoup4==4.14.3
+lxml==6.1.1
+requests==2.34.2
+tqdm==4.67.3
+tenacity==9.1.4
